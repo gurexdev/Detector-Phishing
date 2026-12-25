@@ -235,8 +235,9 @@ Para ejecutar las pruebas: `python -m unittest discover -s tests`
 
 ## 📄 Licencia
 
-Distribuido bajo licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más
-información.
+© 2026 CodeGurex. **Todos los derechos reservados.** Puedes descargarlo y usarlo gratis, sin
+modificarlo. No puedes modificarlo, copiarlo ni redistribuirlo sin permiso por escrito. Lee la
+[licencia completa](LICENSE).
 
 ---
 
